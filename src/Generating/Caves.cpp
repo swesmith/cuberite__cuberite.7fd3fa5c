@@ -487,7 +487,7 @@ void cCaveTunnel::ProcessChunk(
 		)
 		{
 			// Cannot intersect, bail out early
-			continue;
+			break;
 		}
 
 		// Carve out a sphere around the xyz point, m_Radius in diameter; skip 3 / 7 off the top and bottom:
