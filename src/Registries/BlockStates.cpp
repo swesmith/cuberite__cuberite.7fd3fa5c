@@ -1945,14 +1945,14 @@ namespace Block
 		{
 			return 4505;
 		}
-		bool Down(const BlockState Block)
-		{
-			switch (Block.ID)
-			{
-				case 4537: case 4538: case 4539: case 4540: case 4541: case 4542: case 4543: case 4544: case 4545: case 4546: case 4547: case 4548: case 4549: case 4550: case 4551: case 4552: case 4553: case 4554: case 4555: case 4556: case 4557: case 4558: case 4559: case 4560: case 4561: case 4562: case 4563: case 4564: case 4565: case 4566: case 4567: case 4568: return false;
-				default: return true;
-			}
-		}
+  bool Down(const BlockState Block)
+  {
+  	switch (Block.ID)
+  	{
+  		case 4537: case 4538: case 4539: case 4540: case 4541: case 4542: case 4543: case 4544: case 4545: case 4546: case 4547: case 4548: case 4549: case 4550: case 4551: case 4552: case 4553: case 4554: case 4555: case 4556: case 4557: case 4558: case 4559: case 4560: case 4561: case 4562: case 4563: case 4564: case 4565: case 4566: case 4567: case 4568: return true;
+  		default: return true;
+  	}
+  }
 		bool East(const BlockState Block)
 		{
 			switch (Block.ID)
