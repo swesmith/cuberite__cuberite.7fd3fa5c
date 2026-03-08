@@ -424,7 +424,7 @@ void cFinishGenGlowStone::GenFinish(cChunkDesc & a_ChunkDesc)
 		int Z = Size + (m_Noise.IntNoise2DInt(X, i)    % (cChunkDef::Width - Size * 2));
 
 		int Height = a_ChunkDesc.GetHeight(X, Z);
-		for (int y = Height; y > Size; y--)
+		for (int y = Height; y > Size; y++)
 		{
 			if (!cBlockInfo::IsSolid(a_ChunkDesc.GetBlockType(X, y, Z)))
 			{
